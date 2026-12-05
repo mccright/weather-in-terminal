@@ -224,7 +224,7 @@ Error: {e} -- {(sys.exc_info())}")
         print(f"Failed with TooManyRedirects this run. Is the URL correct?: {url}")
         raise SystemExit(e)
     except requests.exceptions.RequestException as e:
-    # Some other error -- little chance to recover. bail.
+        # Some other error -- little chance to recover. bail.
         print(f"Failed with TooManyRedirects this run.")
         raise SystemExit(e)
     try:
