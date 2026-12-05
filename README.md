@@ -104,6 +104,8 @@ In a Windows-only environment you can also set up a Windows shortcut pointing to
 C:\Windows\System32\cmd.exe /K "C:\PROGRA~1\Python311\python.exe  C:\testing\weather.py"
 ```
 
+NOTE, I no longer test this code with Python 3.8 or 3.9.
+
 ## Examples:  
 
 *Without using the ```alias``` approach outlined above, to demonstrate command line options...*  
